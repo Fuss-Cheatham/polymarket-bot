@@ -1,1 +1,2 @@
 {"timestamp": 1774531500, "direction": "down", "amount": 10.0, "entry_price": 0.5, "confidence": 0.2857142857142857, "score": -2.0, "mode": "safe", "paper": true, "outcome": "up", "won": false, "pnl": -10.0, "window_delta_pct": 0.0}
+{"timestamp": 1774532100, "direction": "up", "amount": 2.5, "entry_price": 0.97, "confidence": 0.5, "score": 3.5, "mode": "safe", "paper": true, "outcome": "up", "won": true, "pnl": 0.07731958762886615, "window_delta_pct": 0.17819433012800226}

@@ -1,0 +1,14 @@
+{
+  "weights": {
+    "window_delta": 5.0,
+    "micro_momentum": 1.0,
+    "acceleration": 0.5,
+    "ema_cross": 0.0,
+    "rsi": 0.5,
+    "volume_surge": 0.0,
+    "bollinger": 2.0
+  },
+  "win_rate": 0.920303605313093,
+  "total_pnl": 14271712575.078964,
+  "mode": "safe"
+}
